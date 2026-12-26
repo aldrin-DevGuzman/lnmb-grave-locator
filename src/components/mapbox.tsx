@@ -89,5 +89,5 @@ export default function Mapbox({ token, directory, graves, selected, me, route, 
     dot.current.setLngLat([me.lng, me.lat]);
   }, [ready, me]);
 
-  return <div ref={box} className="h-full w-full" role="region" aria-label="Map of the cemetery" />;
+  return <div ref={box} className="h-full w-full bg-lawn" role="region" aria-label="Map of the cemetery" />;
 }
