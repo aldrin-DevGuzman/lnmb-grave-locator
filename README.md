@@ -61,7 +61,7 @@ npm run build
    | `BETTER_AUTH_SECRET` | A random string, for example from `openssl rand -base64 32` |
    | `NEXT_PUBLIC_MAPBOX_TOKEN` | A Mapbox public token (`pk.`) |
 
-4. Deploy. Each build applies migrations and adds the starting data if the tables are empty.
+4. Deploy. Each production build applies migrations and adds the starting data if the tables are empty.
 5. In Mapbox, restrict the token to your site's URL. The token is visible in the browser, so this is what stops others from using it.
 
 For a custom domain, also set `BETTER_AUTH_URL` to its full URL.
