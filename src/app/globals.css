@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-field: #1d4a31;
+  --color-lawn: #dfeadb;
+  --color-ink: #14201a;
+  --color-gold: #d9a21b;
+  --color-gold-light: #f5cf6a;
+  --color-route: #1f4fb0;
+  --font-display: var(--font-marcellus), Georgia, serif;
+  --font-sans: var(--font-public-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  html, body { height: 100%; }
+  body { background: white; color: var(--color-ink); font-family: var(--font-sans); }
+  button, select, [role="button"] { cursor: pointer; }
+  button:disabled, select:disabled { cursor: default; opacity: 0.6; }
+  :focus-visible { outline: 3px solid var(--color-route); outline-offset: 2px; }
+}
+
+@layer components {
+  .page { @apply mx-auto w-full max-w-3xl flex-1 overflow-y-auto px-5 py-8; }
+  .title { @apply font-display text-4xl leading-tight; }
+  .subtitle { @apply mt-10 font-display text-2xl; }
+  .link { @apply font-semibold text-field underline underline-offset-4; }
+  .field { @apply min-h-11 rounded border border-ink/50 bg-white px-3; }
+  .button { @apply inline-flex min-h-11 items-center gap-2 rounded bg-field px-4 font-semibold text-white hover:bg-ink; }
+  .button-plain { @apply inline-flex min-h-11 items-center gap-2 rounded border border-field px-4 font-semibold text-field hover:bg-lawn; }
+  .notice { @apply border-l-4 border-gold bg-gold/15 px-3 py-2; }
+}
